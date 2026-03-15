@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 1. 背景轨道 (Track) -->
+    <!-- id 必须为 background -->
+    <item android:id="@android:id/background">
+        <shape>
+            <solid android:color="#11000000" /> <!-- 对应原来的 bg_voice_progress_track 颜色 -->
+            <corners android:radius="2dp" />    <!-- 圆角，高度的一半 -->
+        </shape>
+    </item>
+
+    <!-- 2. 第二进度 (Secondary Progress) - 可选，不用可以不写 -->
+
+    <!-- 3. 当前进度 (Progress) -->
+    <!-- id 必须为 progress -->
+    <item android:id="@android:id/progress">
+        <scale android:scaleWidth="100%">
+            <shape>
+                <solid android:color="#88000000" /> <!-- 对应原来的 bg_voice_progress_fill 颜色 -->
+                <corners android:radius="2dp" />
+            </shape>
+        </scale>
+    </item>
+
+</layer-list>

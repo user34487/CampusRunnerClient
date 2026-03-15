@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_width0_0_corner16_ffffffff"
+        android:padding="12dp">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cv_cover"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/iv_cover"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                tools:src="@drawable/ic_no_image" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/tv_title_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="标题:"
+            android:textColor="#FF000000"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toTopOf="@id/tv_id_text"
+            app:layout_constraintStart_toEndOf="@id/cv_cover"
+            app:layout_constraintTop_toTopOf="@id/cv_cover" />
+
+        <TextView
+            android:id="@+id/tv_id_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="编号:"
+            android:textColor="#FF000000"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toTopOf="@id/tv_time_text"
+            app:layout_constraintStart_toStartOf="@id/tv_title_text"
+            app:layout_constraintTop_toBottomOf="@id/tv_title_text" />
+
+        <TextView
+            android:id="@+id/tv_time_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="时间:"
+            android:textColor="#FF000000"
+            android:textSize="12sp"
+            app:layout_constraintTop_toBottomOf="@id/tv_id_text"
+            app:layout_constraintStart_toStartOf="@id/tv_title_text"
+            app:layout_constraintBottom_toBottomOf="@id/cv_cover"/>
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#FF000000"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/tv_title_text"
+            app:layout_constraintTop_toTopOf="@id/tv_title_text"
+            tools:text="测试标题" />
+
+        <TextView
+            android:id="@+id/tv_id"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:ellipsize="end"
+            android:textColor="#FF000000"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/tv_id_text"
+            app:layout_constraintTop_toTopOf="@id/tv_id_text"
+            tools:text="测试编号" />
+
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:ellipsize="end"
+            android:textColor="#FF000000"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/tv_time_text"
+            app:layout_constraintTop_toTopOf="@id/tv_time_text"
+            tools:text="测试时间" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.CampusRunner" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!-- 用于启动页的主题 -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- 启动页背景色 -->
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <!-- 启动页动画 -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/avd_splash_logo</item>
+        <!-- 启动页动画时长 -->
+        <item name="windowSplashScreenAnimationDuration">1200</item>
+        <!-- 启动结束后，App 切换回原来主题 -->
+        <item name="postSplashScreenTheme">@style/Theme.CampusRunner</item>
+    </style>
+</resources>

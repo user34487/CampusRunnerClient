@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/status_all" android:title="全部" />
+    <item android:id="@+id/status_reviewing" android:title="待审核" />
+    <item android:id="@+id/status_waiting" android:title="待接单" />
+    <item android:id="@+id/status_performing" android:title="进行中" /> <!-- 对应待完成 -->
+    <item android:id="@+id/status_completed" android:title="已完成" />
+    <item android:id="@+id/status_rejected" android:title="审核不通过" />
+    <item android:id="@+id/status_canceled" android:title="已取消" />
+</menu>

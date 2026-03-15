@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:background="#FFF9F9F9">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:paddingBottom="8dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/tv_precise_search"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:text="精确搜索"
+                android:textColor="#FF228AD6"
+                android:textSize="20sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_order_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="4dp"
+                android:text="订单编号"
+                android:textColor="#FF000000"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_precise_search" />
+
+            <EditText
+                android:id="@+id/et_order_id"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/shape_width2_ffcccccc_corner999_ffffffff"
+                android:gravity="end"
+                android:inputType="numberDecimal"
+                android:maxLength="10"
+                android:maxLines="1"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="2dp"
+                android:textColor="#FF000000"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/tv_order_id"
+                app:layout_constraintEnd_toStartOf="@id/btn_precise_search"
+                app:layout_constraintStart_toEndOf="@id/tv_order_id"
+                app:layout_constraintTop_toTopOf="@id/tv_order_id" />
+
+            <TextView
+                android:id="@+id/btn_precise_search"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/shape_width0_0_corner999_ff228ad6"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="2dp"
+                android:text="查找"
+                android:textColor="#FFFFFFFF"
+                app:layout_constraintBottom_toBottomOf="@id/tv_order_id"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tv_order_id" />
+
+            <View
+                android:id="@+id/v_dividing_line"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="8dp"
+                android:background="#FFCCCCCC"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_order_id" />
+
+            <TextView
+                android:id="@+id/tv_range_search"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:text="范围搜索"
+                android:textColor="#FF228AD6"
+                android:textSize="20sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/v_dividing_line" />
+
+            <TextView
+                android:id="@+id/tv_order_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="4dp"
+                android:text="订单类型"
+                android:textColor="#FF000000"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_range_search" />
+
+            <TextView
+                android:id="@+id/tv_order_type_select"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/shape_width2_ffcccccc_corner999_ffffffff"
+                android:gravity="end"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="3dp"
+                android:text="全部"
+                android:textColor="#FF000000"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/tv_order_type"
+                app:layout_constraintEnd_toEndOf="@id/et_order_id"
+                app:layout_constraintStart_toEndOf="@id/tv_order_type"
+                app:layout_constraintTop_toTopOf="@id/tv_order_type" />
+
+            <TextView
+                android:id="@+id/tv_user_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:text="用户编号"
+                android:textColor="#FF000000"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_order_type" />
+
+            <EditText
+                android:id="@+id/et_user_id"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/shape_width2_ffcccccc_corner999_ffffffff"
+                android:gravity="end"
+                android:hint="选填"
+                android:inputType="numberDecimal"
+                android:maxLength="10"
+                android:maxLines="1"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="2dp"
+                android:textColor="#FF000000"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/tv_user_id"
+                app:layout_constraintEnd_toEndOf="@id/tv_order_type_select"
+                app:layout_constraintStart_toEndOf="@id/tv_user_id"
+                app:layout_constraintTop_toTopOf="@id/tv_user_id" />
+
+            <TextView
+                android:id="@+id/tv_user_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:text="用户职能"
+                android:textColor="#FF000000"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_user_id" />
+
+            <TextView
+                android:id="@+id/tv_user_type_select"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/shape_width2_ffcccccc_corner999_ffffffff"
+                android:gravity="end"
+                android:hint="选填"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="3dp"
+                android:textColor="#FF000000"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@id/tv_user_type"
+                app:layout_constraintEnd_toStartOf="@id/btn_range_search"
+                app:layout_constraintStart_toEndOf="@id/tv_user_type"
+                app:layout_constraintTop_toTopOf="@id/tv_user_type" />
+
+            <TextView
+                android:id="@+id/btn_range_search"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/shape_width0_0_corner999_ff228ad6"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="2dp"
+                android:text="查找"
+                android:textColor="#FFFFFFFF"
+                app:layout_constraintBottom_toBottomOf="@id/tv_user_type"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tv_user_type" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.drake.brv.PageRefreshLayout
+            android:id="@+id/prl_content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cl_top_bar">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </com.drake.brv.PageRefreshLayout>
+
+        <TextView
+            android:id="@+id/btn_control"
+            android:layout_width="24dp"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:gravity="center"
+            android:text="收起"
+            android:textColor="#FF000000"
+            android:textSize="18sp"
+            android:paddingHorizontal="2dp"
+            android:layout_marginEnd="8dp"
+            app:layout_constraintEnd_toEndOf="@id/cl_top_bar"
+            app:layout_constraintTop_toBottomOf="@id/cl_top_bar" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

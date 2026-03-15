@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#3311B4D4"> <!-- 点击时的水波纹颜色 -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#33228AD6" /> <!-- 极浅的青色背景 -->
+            <size
+                android:width="48dp"
+                android:height="48dp" />
+        </shape>
+    </item>
+</ripple>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/status_all"
+        android:title="全部" />
+    <item
+        android:id="@+id/status_reviewing"
+        android:title="待审核" />
+    <item
+        android:id="@+id/status_completed"
+        android:title="已发布" />
+    <item
+        android:id="@+id/status_rejected"
+        android:title="审核不通过" />
+    <item
+        android:id="@+id/status_deleted"
+        android:title="已下架" />
+</menu>
